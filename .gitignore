@@ -1,0 +1,15 @@
+# clé API et environnement
+.env
+venv/
+.venv/
+
+# base vectorielle générée
+chroma_db_data/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / éditeur
+.DS_Store
+.vscode/
