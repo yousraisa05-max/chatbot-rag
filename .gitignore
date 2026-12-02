@@ -13,3 +13,5 @@ __pycache__/
 # OS / éditeur
 .DS_Store
 .vscode/
+evaluation/*.pdf
+evaluation/cache.json
