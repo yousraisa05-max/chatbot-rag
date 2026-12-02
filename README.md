@@ -46,7 +46,7 @@ Réponse avec les pages citées
 
 ```bash
 # 1. Cloner le projet
-git clone https://github.com/<yousraisa05-max>/chatbot-rag.git
+git clone https://github.com/yousraisa05-max/chatbot-rag.git
 cd chatbot-rag
 
 # 2. Créer et activer un environnement virtuel
